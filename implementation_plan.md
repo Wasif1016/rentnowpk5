@@ -27,6 +27,7 @@ Building a premium, full-featured vehicle rental marketplace for Pakistan with N
   - `Message`: Chat threads between Customer and Vendor.
   - `Notification`: Real-time alerts.
 - **Supabase Auth**: Integration for social and email login.
+Scaleable code - clean code
 
 ### Phase 3: Vendor Onboarding & Listings
 - Account creation with Email and Phone.
