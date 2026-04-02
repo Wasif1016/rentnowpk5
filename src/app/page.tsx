@@ -1,46 +1,13 @@
 "use client";
 
 import React from "react";
+import { Header } from "@/components/layout/header";
 
 export default function Home() {
   return (
     <div className="bg-background text-on-surface antialiased font-body">
       {/* TopNavBar */}
-      <nav className="bg-white/80 backdrop-blur-md sticky top-0 z-[60] border-b border-surface-variant/30">
-        <div className="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
-          <div className="flex items-center gap-12">
-            <a className="text-2xl font-extrabold tracking-tighter text-primary" href="#">
-              RentNow<span className="text-secondary">PK</span>
-            </a>
-            <div className="hidden md:flex gap-8 items-center">
-              <a className="text-primary font-bold text-sm tracking-tight border-b-2 border-primary" href="#">
-                Explore
-              </a>
-              <a className="text-on-surface-variant hover:text-primary transition-colors text-sm font-medium tracking-tight" href="#">
-                Host Your Car
-              </a>
-              <a className="text-on-surface-variant hover:text-primary transition-colors text-sm font-medium tracking-tight" href="#">
-                My Bookings
-              </a>
-            </div>
-          </div>
-          <div className="flex items-center gap-5">
-            <button className="p-2.5 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-all">
-              <span className="material-symbols-outlined text-[22px]">search</span>
-            </button>
-            <button className="p-2.5 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-all relative">
-              <span className="material-symbols-outlined text-[22px]">notifications</span>
-              <span className="absolute top-2 right-2 w-2 h-2 bg-error rounded-full ring-2 ring-white"></span>
-            </button>
-            <div className="h-10 w-10 rounded-full bg-surface-container overflow-hidden ring-2 ring-primary/10 cursor-pointer hover:ring-primary/30 transition-all">
-              <img
-                alt="User profile"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOiR8ziec6itkknsZH-76JUAUQt76YrPSMKno9ReSjJUXEhBgp1W238teFyr9kEPCtUeKlDAgkbdGJylaIHzOilrB0Za4baqjGHdDFpr3iEKuUwvnloCDwb0shf1w8YjeCZJ4LZsH1eavSrviJhm_rjlGAaxjJ4KS5W4zsD7hA_yh5oy4cXA74asbI6H2EDS52aodQLIf7SoDV674Ez8TmB2BJu_SxC7AelJg6aZ7FKhLZ44Dlw_jeQemp-adlNcrfsgib2CzDh6LR"
-              />
-            </div>
-          </div>
-        </div>
-      </nav>
+      <Header />
 
       {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center overflow-hidden">

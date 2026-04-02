@@ -12,14 +12,14 @@ Building a premium, full-featured vehicle rental marketplace for Pakistan with N
 
 ## Proposed Changes
 
-### Phase 1: Project Initialization & Design System
+### Phase 1: Project Initialization & Design System ✅
 - Initialize Next.js 16 with App Router and TypeScript.
 - Configure Tailwind CSS v4 with custom brand colors (Green/Modern Gold/Dark Navy).
 - Set up Radix UI for accessible components.
 - Configure `next-themes` for Dark/Light mode support.
 
-### Phase 2: Core Data & Auth
-- **Database Schema (Prisma)**:
+### Phase 2: Core Data & Auth ✅
+- **Database Schema (Drizzle)**:
   - `User`: Roles (ADMIN, VENDOR, CUSTOMER).
   - `Agency`: Linked to VENDOR, stores verification status, ID card, video URL.
   - `Vehicle`: Linked to Agency, Daily/Monthly rates, With/Without driver.
@@ -27,17 +27,17 @@ Building a premium, full-featured vehicle rental marketplace for Pakistan with N
   - `Message`: Chat threads between Customer and Vendor.
   - `Notification`: Real-time alerts.
 - **Supabase Auth**: Integration for social and email login.
-Scaleable code - clean code
 
-### Phase 3: Vendor Onboarding & Listings
+### Phase 3: Vendor Onboarding & Listings ✅
 - Account creation with Email and Phone.
 - Verification step: Upload ID card and Video (Cloudinary).
 - Listing management: Multi-step form for vehicle details, pricing, and availability.
 
-### Phase 4: Booking Experience
+### Phase 4: Booking Experience ✅
 - Search/Filter engine for cars by city and type.
 - Detail page with rich imagery and "Check Availability" modal.
 - Location integration using `react-google-autocomplete` or similar for Pakistan geodata.
+
 
 ### Phase 5: Chat & Booking Cards
 - Real-time chat system using PostgreSQL/Server Actions or WebSockets (if needed).
